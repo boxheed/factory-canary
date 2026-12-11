@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sources": {
+    "repo:workspace/docs/work-orders/WO-001-json-formatter.md": {
+      "content_hash": "sha256:8f1e9ec71c181ea18e64866b7e3816957e9d31bad3934ef9c4426aa6dd346774",
+      "last_ingested": "2026-12-11T22:17:09Z",
+      "pages_produced": [
+        "references/wo-001-json-formatter.md",
+        "concepts/cli-architecture.md",
+        "concepts/cli-argument-and-error-handling.md",
+        "concepts/testing-and-verification-pipeline.md"
+      ],
+      "source_type": "document",
+      "project": "workspace"
+    },
+    "repo:workspace/commit/70def6f12b264d673edeef4fba8b8a5c943d72a3": {
+      "content_hash": "sha256:e9834a33b0cfd958f67189c4bdd3121e42e96d888d83c297c69c0c64b816b048",
+      "last_ingested": "2026-12-11T22:17:09Z",
+      "pages_produced": [
+        "references/wo-001-json-formatter.md",
+        "concepts/cli-architecture.md",
+        "concepts/cli-argument-and-error-handling.md",
+        "concepts/testing-and-verification-pipeline.md"
+      ],
+      "source_type": "document",
+      "project": "workspace"
+    }
+  },
+  "stats": {
+    "total_sources_ingested": 2,
+    "total_pages": 4
+  }
+}
